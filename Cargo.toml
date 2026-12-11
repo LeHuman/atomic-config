@@ -1,0 +1,20 @@
+[package]
+name = "atomic-config"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85"
+description = "A robust, versioned, and atomic TOML configuration manager"
+repository = "https://github.com/LeHuman/atomic-config"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+include = ["/src/**", "/README.md", "/LICENSE-APACHE", "/LICENSE-MIT"]
+keywords = ["configuration", "toml", "atomic", "migration"]
+categories = ["config"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+toml = "1.2"
+tempfile = "3.10"
+directories = "6.0"
+thiserror = "2.0"
+fd-lock = "4"
